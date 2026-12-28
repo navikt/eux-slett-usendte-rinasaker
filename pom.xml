@@ -7,7 +7,7 @@
     <parent>
         <groupId>no.nav.eux</groupId>
         <artifactId>parent-pom</artifactId>
-        <version>3.0.1</version>
+        <version>3.0.7</version>
     </parent>
 
     <groupId>no.nav.eux.slett.usendte.rinasaker</groupId>
@@ -15,7 +15,7 @@
     <version>1.0-SNAPSHOT</version>
 
     <properties>
-        <flyway.version>13.2.0</flyway.version>
+        <flyway.version>13.15.0</flyway.version>
         <!-- mock-oauth2-server (token-support 7) requires mockwebserver 5.x -->
         <okhttp3.version>5.5.0</okhttp3.version>
     </properties>
